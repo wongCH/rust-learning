@@ -1,0 +1,19 @@
+# Build output
+/target/
+
+# Cargo lock file (keep for binaries, ignore for libraries)
+# Cargo.lock
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local

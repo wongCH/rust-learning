@@ -1,0 +1,20 @@
+[package]
+name = "rust-lesson"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name wong.hun@gmail.com"]
+description = "Rust learning project"
+
+[dependencies]
+
+[dev-dependencies]
+
+# Optimize for fast compile times during development
+[profile.dev]
+opt-level = 0
+debug = true
+
+# Optimize for performance in release builds
+[profile.release]
+opt-level = 3
+lto = true
